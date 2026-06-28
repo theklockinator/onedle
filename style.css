@@ -1,0 +1,212 @@
+@import url('https://fonts.cdnfonts.com/css/clear-sans');
+
+#title {
+    text-align: center;
+    font-family: "Clear Sans", sans-serif;
+    font-size: 4vh;
+}
+
+#description {
+    text-align: center;
+    font-family: "Clear Sans", sans-serif;
+    font-size: 2vh;
+}
+
+#charcontainer {
+    position: absolute;
+    top: 18vh;
+    left: 50%;
+    transform: translateX(-50%);
+    max-height: 12vh;
+    overflow: hidden;
+}
+
+#char {
+    width: 10vh;
+    height: 10vh;
+    text-align: center;
+    color: #fff;
+    background-color: transparent;
+    border: 0.5vh solid #787c7f;
+    padding-bottom: 1vh;
+    font-family: "Clear Sans", sans-serif;
+    font-size: 9vh;
+}
+
+#char:focus {
+    outline: none;
+}
+
+.button {
+    height: max(5vh, 30px);
+    text-align: center;
+    border: 0.2vh solid #787c7f;
+    padding-bottom: 0.25vh;
+    font-family: "Clear Sans", sans-serif;
+    font-size: max(2vh, 12px);
+}
+
+.button:disabled {
+    color: #ddd;
+}
+
+#enterbutton {
+    position: absolute;
+    top: 32vh;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+#newbutton {
+    position: absolute;
+    top: calc(32vh + max(6vh, 36px));
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+#feedback {
+    position: absolute;
+    top: calc(32vh + max(10vh, 60px));
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: "Clear Sans", sans-serif;
+    font-size: 2vh;
+}
+
+#statstitle {
+    position: absolute;
+    top: calc(32vh + max(20vh, 120px));
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: "Clear Sans", sans-serif;
+    font-size: 2vh;
+}
+
+#statscontainer {
+    position: absolute;
+    top: calc(32vh + max(26vh, 144px));
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 2vh;
+}
+
+.stats {
+    width: 4vh;
+    height: 4vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Clear Sans", sans-serif;
+    font-size: 2vh;
+}
+
+.stats.stat1 {
+    background-color: #6ca965;
+}
+
+.stats.stat2 {
+    background-color: #c8b653;
+}
+
+.stats.stat3 {
+    background-color: #787c7f;
+}
+
+#statsdetailsbutton {
+    position: absolute;
+    top: calc(32vh + max(32vh, 192px));
+    left: 50%;
+    transform: translateX(-50%);
+    color: #fff;
+    background: none;
+    border: none;
+    text-decoration: underline #fff dotted;
+    text-underline-position: under;
+    font-family: "Clear Sans", sans-serif;
+    font-size: 2vh;
+}
+
+#popupunfocus {
+    position: absolute;
+    top: 0vh;
+    left: 0vh;
+    width: 100%;
+    height: 100%;
+    z-index: -999;
+}
+
+#statsdetailspopup {
+    position: absolute;
+    top: 10vh;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(50vh, 60%);
+    height: 80vh;
+    background-color: #000;
+    border: 0.5vh solid #787c7f;
+    border-top-width: max(2vh, 16px);
+    font-family: "Clear Sans", sans-serif;
+    font-size: 2vh;
+    z-index: 9999;
+}
+
+#closestatsdetailspopup {
+    position: absolute;
+    top: calc(-1 * max(2vh, 16px));
+    right: 0.5vh;
+    width: 2vh;
+    height: max(2vh, 16px);
+    background-color: #fff;
+    border: 2px solid #000;
+    font-size: max(2vh, 16px);
+}
+
+#closestatsdetailspopup span {
+    position: relative;
+    top: -4px;
+    left: -4px;
+}
+
+#guessgridcontainer {
+    width: 100%;
+    height: 100%;
+    overflow: scroll;
+}
+
+#guessgridcontainer::-webkit-scrollbar {
+    width: 14px;
+    background-color: #000;
+}
+
+#guessgridcontainer::-webkit-scrollbar-corner {
+    background-color: transparent;
+}
+
+#guessgridcontainer::-webkit-scrollbar-thumb {
+    background-color: #bababa;
+    border: 3px solid transparent;
+    border-radius: 7px;
+    background-clip: content-box;
+}
+
+#guessgrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(3vh, 1fr));
+    gap: 0.5vh;
+    padding: 2vh;
+}
+
+.box {
+    aspect-ratio: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Clear Sans", sans-serif;
+    font-size: 2vh;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+}

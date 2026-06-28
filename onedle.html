@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            onedle
+        </title>
+
+        <link rel="stylesheet" href="style.css">
+        <script src="words.js"></script>
+        <script src="script.js" defer></script>
+    </head>
+
+    <body>
+        <h1 id="title">onedle</h1>
+        <p id="description">wordle but you can only guess one letter</p>
+        <div id="charcontainer">
+            <input type="text" id="char" maxlength="1" oninput="this.value = this.value.toUpperCase().replace(/[^A-Z]/, '');" autofocus>
+        </div>
+        <br><br>
+        <button class="button" id="enterbutton">&nbsp;ENTER&thinsp;</button>
+        <button class="button" id="newbutton">&nbsp;NEW ONEDLE&thinsp;</button>
+        <p id="feedback"></p>
+        <p id="statstitle">stats</p>
+        <div id="statscontainer">
+            <span class="stats stat1"></span>
+            <span class="stats stat2"></span>
+            <span class="stats stat3"></span>
+        </div>
+        <button id="statsdetailsbutton">details</button>
+        <div id="popupunfocus"></div>
+        <div id="statsdetailspopup" hidden>
+            <button id="closestatsdetailspopup">
+                <span>&times;</span>
+            </button>
+            <div id="guessgridcontainer">
+                <div id="guessgrid"></div>
+            </div>
+        </div>
+    </body>
+</html>
